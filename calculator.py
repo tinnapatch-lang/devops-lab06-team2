@@ -1,10 +1,11 @@
 def add(a, b):
+    """คืนผลบวกของ a และ b"""
     return a + b
 
 def subtract(a, b):
     return a - b
 
-def multiply(a, b):
+def times(a, b):
     return a * b
 
 def divide(a, b):
@@ -14,3 +15,29 @@ def divide(a, b):
 
 def power(a, b):
     return a ** b
+
+def maximum(numbers):
+    if len(numbers) == 0:
+        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+    return max(numbers)
+
+def percent(part, whole):
+    if whole == 0:
+        raise ValueError("whole ต้องไม่เป็น 0")
+    return part / whole * 100
+
+def factorial(n):
+    if n < 0:
+        raise ValueError("n ต้องไม่ติดลบ")
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+  
+def average(numbers):
+    if len(numbers) == 0:
+        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+    return sum(numbers) / len(numbers)
+
+def square(a):
+    return times(a, a)
