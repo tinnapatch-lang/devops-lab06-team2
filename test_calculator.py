@@ -1,4 +1,5 @@
 import pytest
+from calculator import add, subtract, multiply, divide, power, maximum
 from calculator import add, subtract, multiply, divide, power, percent
 from calculator import add, subtract, multiply, divide, power, factorial
 from calculator import add, subtract, multiply, divide, power, average
@@ -23,6 +24,11 @@ def test_multiply():
 def test_power():
     assert power(2, 3) == 8
     
+def test_maximum():
+    assert maximum([3, 9, 4]) == 9
+    with pytest.raises(ValueError):
+        maximum([])
+
 def test_percent():
     assert percent(25, 200) == 12.5
     with pytest.raises(ValueError):
