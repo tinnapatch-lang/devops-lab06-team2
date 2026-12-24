@@ -1,6 +1,6 @@
 def add(a, b):
     """คืนผลบวกของ a และ b"""
-    return a + b + 1
+    return a + b
 
 def subtract(a, b):
     return a - b
