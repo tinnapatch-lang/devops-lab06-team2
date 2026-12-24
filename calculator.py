@@ -40,4 +40,4 @@ def average(numbers):
     return sum(numbers) / len(numbers)
 
 def square(a):
-    return multiply(a, a)
+    return times(a, a)
