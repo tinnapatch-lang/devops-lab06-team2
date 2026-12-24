@@ -1,8 +1,8 @@
 import pytest
-from calculator import add, subtract, multiply, divide, power, maximum
-from calculator import add, subtract, multiply, divide, power, percent
-from calculator import add, subtract, multiply, divide, power, factorial
-from calculator import add, subtract, multiply, divide, power, average
+from calculator import add, subtract, times, divide, power, maximum
+from calculator import add, subtract, times, divide, power, percent
+from calculator import add, subtract, times, divide, power, factorial
+from calculator import add, subtract, times, divide, power, average
 
 def test_add():
     assert add(2, 3) == 5
@@ -18,8 +18,8 @@ def test_divide_by_zero():
     with pytest.raises(ValueError):
         divide(1, 0)
 
-def test_multiply():
-    assert multiply(4, 3) == 12
+def test_times():
+    assert times(4, 3) == 12
 
 def test_power():
     assert power(2, 3) == 8
